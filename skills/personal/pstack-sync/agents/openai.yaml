@@ -1,0 +1,5 @@
+interface:
+  display_name: "pstack Sync"
+  short_description: "Pull upstream pstack changes into vendored skills"
+policy:
+  allow_implicit_invocation: false
